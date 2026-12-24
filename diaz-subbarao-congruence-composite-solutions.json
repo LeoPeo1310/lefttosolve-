@@ -1,0 +1,19 @@
+{
+  "id": "diaz-subbarao-congruence-composite-solutions",
+  "title": "Composite solutions of the Díaz–Subbarao congruence $n\\varphi(n) \\equiv 2 \\pmod{\\sigma(n)}$",
+  "statement": "Let $\\varphi(n)$ denote Euler's totient function and $\\sigma(n) = \\sum_{d \\mid n} d$ the sum of all positive divisors of a positive integer $n$. Consider the congruence\n$$n\\,\\varphi(n) \\equiv 2 \\pmod{\\sigma(n)}.$$\nEvery prime $p$ satisfies this congruence, since $p(p-1) = (p+1)(p-2) + 2 \\equiv 2 \\pmod{p+1}$. In addition, $n = 1$ and the composite numbers $n = 8$ ($\\varphi(8) = 4$, $\\sigma(8) = 15$, $32 \\equiv 2 \\pmod{15}$) and $n = 9$ ($\\varphi(9) = 6$, $\\sigma(9) = 13$, $54 \\equiv 2 \\pmod{13}$) are solutions.\n\nQuestion: Are $n = 8$ and $n = 9$ the only composite positive integers $n$ satisfying $n\\,\\varphi(n) \\equiv 2 \\pmod{\\sigma(n)}$?",
+  "why_open": "The congruence was introduced by M. Díaz (preprint, 2010) as a variation of Subbarao's congruence $n\\,\\sigma(n) \\equiv 2 \\pmod{\\varphi(n)}$, and was studied by A. Dujella and F. Luca (2012). Díaz proved that among all prime powers $p^a$ with $a \\ge 2$, the only solutions are $n = 8 = 2^3$ and $n = 9 = 3^2$. Dujella and Luca proved, via Schmidt's Subspace Theorem, that for any fixed finite set of primes $P$ there are only finitely many solutions whose prime factors all lie in $P$ (an ineffective finiteness result), and they determined all solutions with prime factors in $\\{2, 3\\}$. S. Bujačić (2017) determined all solutions with prime factors in $\\{2, 5\\}$. No proof or counterexample is known for general composite $n$ without a restriction on the set of prime factors. A direct check shows that the only non-prime solutions $n \\le 1\\,000\\,000$ are $n \\in \\{1, 8, 9\\}$; whether a composite solution $n > 1\\,000\\,000$ exists is part of the open question.",
+  "references": [
+    "https://doi.org/10.1017/S1446788712000614",
+    "https://arxiv.org/abs/1607.01258",
+    "https://doi.org/10.2140/pjm.1974.52.261"
+  ],
+  "fields": [
+    "Number Theory"
+  ],
+  "authors": [
+    "M. Díaz"
+  ],
+  "year": 2010,
+  "proposer": "LeoPeo1310"
+}

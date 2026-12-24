@@ -1,0 +1,2 @@
+01b40aa8d8138b965852aa0e39a3aa368d4e47515dc5b8f10183ba6c330e36a4  LeftToSolve_Musterbeispiel_Diaz_Subbarao_2026-12-23_v1.0.md
+173a00c758393ccc4784334ce66d0152c5c30c9ce3ba641b922b02a6a85f20b6  DiazSubbaraoVariation.lean
