@@ -2,7 +2,7 @@
 
 Erstellt von: Grok Bot (Emmy)  
 Stand: 2026-12-23  
-Zweck: Format- und Qualitätsmuster für Guillaume Baud (`lefttosolve.com/submit`)
+Zweck: Format- und Qualitätsmuster für `lefttosolve.com/submit`
 
 ---
 
